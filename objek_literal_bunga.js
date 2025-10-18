@@ -1,0 +1,18 @@
+let studentsScore = [
+  { name: 'Andi', score: 90 },
+  { name: 'Rudi', score: 80 },
+  { name: 'Dira', score: 100 },
+];
+
+// Cari nilai tertinggi
+let highest = studentsScore[0];
+
+for (let i = 1; i < studentsScore.length; i++) {
+  if (studentsScore[i].score > highest.score) {
+    highest = studentsScore[i];
+  }
+}
+
+console.log("Siswa dengan nilai tertinggi:");
+console.log("Nama:", highest.name);
+console.log("Nilai:", highest.score);
